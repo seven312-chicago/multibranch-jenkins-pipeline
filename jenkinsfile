@@ -4,7 +4,7 @@ pipeline{
     stages{
         stage('Checkout'){
             steps{
-                echo 'Checking out the code from sharanya branch...'
+                echo 'Checking out the code from seven branch...'
                 checkout scm
             }
         }
